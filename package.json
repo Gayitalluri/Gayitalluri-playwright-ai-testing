@@ -1,0 +1,29 @@
+{
+  "name": "playwright-ai-testing",
+  "version": "1.0.0",
+  "description": "AI-powered test automation project demonstrating visual testing, AI-driven locators, and intelligent test strategies",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "debug": "playwright test --debug",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen"
+  },
+  "keywords": [
+    "playwright",
+    "ai-testing",
+    "visual-testing",
+    "test-automation",
+    "e2e-testing"
+  ],
+  "author": "Software Test Engineer",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@playwright/test": "^1.65.2",
+    "playwright": "^1.65.2",
+    "pixelmatch": "^5.3.0",
+    "pngjs": "^6.0.0"
+  }
+}
